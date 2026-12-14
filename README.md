@@ -1,6 +1,6 @@
 # Remote-Control-ios
 无感点链接即可远控，支持iOS 13-18远控
-详情链接：https://aloure-web.top/posts/%E6%94%AF%E6%8C%81ios-13-18%E8%BF%9C%E6%8E%A7%E5%A4%96%E9%9D%A2%E5%9C%A8%E5%8D%962000u-%E5%90%8C%E6%AC%BE%E7%9A%84
+详情文章链接：https://aloure-web.top
 
 OS 13：
 
